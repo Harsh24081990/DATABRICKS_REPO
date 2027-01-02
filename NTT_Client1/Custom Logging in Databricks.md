@@ -1,9 +1,7 @@
 # Custom logging in databricks
 
-Utility class for logging to the databricks notebook.
+Below is ChatGPT generated generic code. This is Utility class for enabling logging in the databricks notebook.
 
-This class leverages the databricks logger to log messages to the notebook.
-TODO: This class will be updated to leverage UDAPLogger in the future.
 
 ```python
 import re
